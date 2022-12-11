@@ -1,3 +1,3 @@
-module sudoku.go
+module piscine
 
 go 1.18
